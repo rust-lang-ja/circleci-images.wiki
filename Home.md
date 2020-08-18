@@ -1,0 +1,1 @@
+Dockerイメージリポジトリ：[quay.io/rust-lang-ja/circleci][image-repo]
