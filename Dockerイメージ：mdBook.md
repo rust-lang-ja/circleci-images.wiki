@@ -1,0 +1,11 @@
+Dockerイメージリポジトリ：[quay.io/rust-lang-ja/circleci][image-repo]
+
+[image-repo]: https://quay.io/repository/rust-lang-ja/circleci
+
+**イメージのタグとインストールされているソフトウェアのバージョン**
+
+| イメージのタグ | mdBook | mdbook-transcheck | Rust |
+|:--|:--|:--|:--|
+| mdbook-0.4.5-rust-1.49.0 | v0.4.5改 | なし | v1.49.0 |
+| mdbook-0.3.6-rust-1.42.0 | v0.3.6 | なし | v1.42.0 |
+| mdbook-0.3.6-rust-1.41.0 | v0.3.6 | なし | v1.41.0 |
